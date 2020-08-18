@@ -22,3 +22,6 @@ Možni argumenti za to so:
 !tekma dp 0
 ```
 > Izpiše naslednjo (prihajajočo) tekmo državnega prvenstva.
+
+### Video prikaz
+[[img/showcase.gif|Cannot load gif.]]
