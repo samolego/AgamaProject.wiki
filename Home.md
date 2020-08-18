@@ -8,7 +8,7 @@ Možni argumenti za to so:
 * `vl` - izpiše tekme vzhodne lige za letošnje leto
   * `naslednja` ali `0` - izpiše naslednjo (prihajajočo tekmo)
   * `številka` - številka tekme, za katero želite datum & lokacijo
-* `dp` - izpiše tekme vzhodne lige za letošnje leto
+* `dp` - izpiše tekme državnega prvenstva za letošnje leto
   * `naslednja` ali `0` - izpiše naslednjo (prihajajočo tekmo)
   * `številka` - številka tekme, za katero želite datum & lokacijo
 
